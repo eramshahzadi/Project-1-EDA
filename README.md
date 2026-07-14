@@ -161,21 +161,24 @@ PROJECT-1-EDA/
 
 ---
 
-## 📷 Sample Chart
+## 📷 Sample Charts
+
+### Study Hours vs Total Score
 
 ![Study Hours vs Total Score](image/study_hours_vs_score.png)
 
 ---
 
-## ✅ Conclusion
+### Grade Distribution
 
-This project successfully demonstrates the complete Exploratory Data Analysis (EDA) workflow.
-
-Using Python, Pandas, Matplotlib, and Seaborn, meaningful insights were extracted from the Student Performance Dataset.
-
-The analysis shows that self-study hours have a significant impact on students' total scores.
+![Grade Distribution](image/grade_distribution.png)
 
 ---
+
+### Correlation Heatmap
+
+![Correlation Heatmap](image/correlation_heatmap.png)
+
 
 ## 👩‍💻 Author
 
@@ -183,4 +186,3 @@ The analysis shows that self-study hours have a significant impact on students' 
 
 Data Science Beginner
 
-s
